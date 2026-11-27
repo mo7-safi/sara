@@ -1,0 +1,146 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>| [Homs Camera]  المنتجات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html">📷 Homs Camera</a>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="index.html">الرئيسية</a>
+    <a class="active" href="products.html">المنتجات</a>
+    <a href="product.html">تفاصيل منتج</a>
+    <a href="account.html">حسابي</a>
+  </nav>
+  <form class="search" action="products.html" method="get" role="search">
+    <input type="search" name="q" placeholder="ابحث عن منتج..." aria-label="بحث">
+    <button type="submit" aria-label="بحث">⌕</button>
+  </form>
+  <div class="header-icons" aria-hidden="true">♡ 🛒 ♙</div>
+</header>
+
+<main class="container">
+
+  <header class="page-title">
+    <p>الرئيسية ← المنتجات</p>
+    <h1>جميع المنتجات</h1>
+    <p>[تشكيلة من افضل الكاميرات والعدسات ومعدات الاضاءة باسعار مناسبة]</p>
+  </header>
+
+  <div class="catalog-layout">
+
+    <aside class="filters">
+      <form action="products.html" method="get">
+        <h2>تصفية النتائج</h2>
+
+        <h3>العلامة التجارية</h3>
+        <label><input type="checkbox" name="brand" value="canon"> Canon</label>
+        <label><input type="checkbox" name="brand" value="sony"> Sony</label>
+        <label><input type="checkbox" name="brand" value="nikon"> Nikon</label>
+        <label><input type="checkbox" name="brand" value="other"> [ماركة أخرى]</label>
+        <hr>
+
+        <h3>نوع المنتج</h3>
+        <label><input type="checkbox" name="type" value="camera"> كاميرا</label>
+        <label><input type="checkbox" name="type" value="lens"> عدسة</label>
+        <label><input type="checkbox" name="type" value="light"> إضاءة</label>
+        <hr>
+
+        <h3>نطاق السعر</h3>
+        <div class="price-range">
+          <input type="number" name="min" min="0" placeholder="من" aria-label="أقل سعر">
+          <input type="number" name="max" min="0" placeholder="إلى" aria-label="أعلى سعر">
+        </div>
+        <hr>
+
+        <h3>التقييم</h3>
+        <label for="rating" class="stars">★★★★★</label>
+        <select id="rating" name="rating">
+          <option value="">الكل</option>
+          <option value="4">4 نجوم فأكثر</option>
+          <option value="3">3 نجوم فأكثر</option>
+        </select>
+
+        <button class="btn" type="submit">تطبيق</button>
+      </form>
+    </aside>
+
+    <section>
+      <div class="toolbar">
+        <span>عرض [عدد] منتجات</span>
+        <label>ترتيب حسب:
+          <select name="sort">
+            <option>الأكثر مبيعًا</option>
+            <option>السعر: الأقل أولًا</option>
+            <option>السعر: الأعلى أولًا</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="product-grid">
+      <article class="product-card">
+        <figure class="thumb">
+          <img src="photo_2026-11-26_04-52-54.jpg" alt="وصف الصورة"> 
+        </figure>
+        <h3>[Sony Alpha A7 III]</h3>
+        <p class="price">1300 $</p>
+        <a class="btn" href="product.html">التفاصيل</a>
+      </article>
+      <article class="product-card">
+        <figure class="thumb">
+           <img src="photo_2026-11-26_04-53-00.jpg" alt="وصف الصورة"> 
+        </figure>
+        <h3>[Fujifilm X-T5]</h3>
+        <p class="price">1600 $</p>
+        <a class="btn" href="product.html">التفاصيل</a>
+      </article>
+      <article class="product-card">
+        <figure class="thumb">
+          <img src="photo_2026-11-26_04-53-04.jpg" alt="وصف الصورة">
+        </figure>
+        <h3>Canon RF 50 </h3>
+        <p class="price"> 199 $ </p>
+        <a class="btn" href="product.html">التفاصيل</a>
+      </article>
+      <article class="product-card">
+        <figure class="thumb">
+           <img src="photo_2026-11-26_04-53-08.jpg" alt="وصف الصورة"> 
+        </figure>
+        <h3>Sony FE 50 </h3>
+        <p class="price"> 240 $</p>
+        <a class="btn" href="product.html">التفاصيل</a>
+      </article>
+      <article class="product-card">
+        <figure class="thumb">
+           <img src="photo_2026-11-26_04-58-14.jpg" alt="وصف الصورة"> 
+        </figure>
+        <h3>[Neewer Vision 4]</h3>
+        <p class="price">450 $</p>
+        <a class="btn" href="product.html">التفاصيل</a>
+      </article>
+      <article class="product-card">
+        <figure class="thumb">
+         <img src="photo_2026-11-26_04-58-26.jpg" alt="وصف الصورة"> 
+        </figure>
+        <h3>[Godox AD300 Pro]</h3>
+        <p class="price"> 260 $</p>
+        <a class="btn" href="product.html">التفاصيل</a>
+      </article>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <p> © [2026] [ Homs Camera] — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>

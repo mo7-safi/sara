@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[اسم المتجر] | الحساب والطلب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html">📷 Homs Camera </a>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="index.html">الرئيسية</a>
+    <a href="products.html">المنتجات</a>
+    <a href="product.html">تفاصيل منتج</a>
+    <a class="active" href="account.html">حسابي</a>
+  </nav>
+  <form class="search" action="products.html" method="get" role="search">
+    <input type="search" name="q" placeholder="ابحث عن منتج..." aria-label="بحث">
+    <button type="submit" aria-label="بحث">⌕</button>
+  </form>
+  <div class="header-icons" aria-hidden="true">♡ 🛒 ♙</div>
+</header>
+
+<main class="container">
+
+  <h1>إنشاء حساب وإتمام الطلب</h1>
+
+  <div class="checkout-layout">
+
+    <form class="form-card" action="account.html" method="get">
+
+      <fieldset>
+        <legend>المعلومات الشخصية</legend>
+        <label for="fullname">الاسم الكامل
+          <input id="fullname" name="fullname" type="text" required minlength="3" placeholder="[أدخل اسمك]">
+        </label>
+        <label for="email">البريد الإلكتروني
+          <input id="email" name="email" type="email" required placeholder="name@gmail.com">
+        </label>
+        <label for="password">كلمة المرور
+          <input id="password" name="password" type="password" required minlength="8" placeholder="[8 أحرف على الأقل]">
+          <span class="hint">يجب ألا تقل عن 8 أحرف.</span>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>عنوان الشحن</legend>
+        <label for="city">المدينة
+          <select id="city" name="city" required>
+            <option value="">[اختر المدينة]</option>
+            <option value="city1"> حمص </option>
+            <option value="city2"> دمشق </option>
+            <option value="city3"> حلب </option>
+          </select>
+        </label>
+        <label for="address">العنوان
+          <input id="address" name="address" type="text" required placeholder="[الشارع، الحي]">
+        </label>
+        <label for="phone">رقم الجوال
+          <input id="phone" name="phone" type="tel" required pattern="[0-9]{10}" title="أدخل 10 أرقام فقط" placeholder="[09xxxxxxxx]">
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>طريقة الدفع</legend>
+        <label class="radio"><input type="radio" name="payment" value="card" required> بطاقة بنكية</label>
+        <label class="radio"><input type="radio" name="payment" value="applepay"> Apple Pay</label>
+        <label class="radio"><input type="radio" name="payment" value="cod"> الدفع عند الاستلام</label>
+      </fieldset>
+
+      <label class="check">
+        <input type="checkbox" name="terms" required> أوافق على الشروط والأحكام
+      </label>
+      <label class="check">
+        <input type="checkbox" name="news"> أرغب في استلام العروض على بريدي
+      </label>
+
+      <button class="btn" type="submit">إنشاء الحساب / متابعة</button>
+    </form>
+
+    <aside class="summary">
+      <h2>ملخص الطلب</h2>
+      <p>DJI Osmo Pocket 3 × 1 <strong> 439 $</strong></p>
+      <hr>
+      <p>الشحن <strong> 10 $</strong></p>
+      <hr>
+      <h3>الإجمالي <strong> 449 $</strong></h3>
+      <a class="btn" href="#">تأكيد الطلب</a>
+      <p class="note">نموذج تجريبي؛ لا تتم معالجة بيانات أو مدفوعات حقيقية.</p>
+    </aside>
+
+  </div>
+</main>
+
+<footer>
+  <p>© [2026] [Homs Camera] — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>

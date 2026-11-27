@@ -1,0 +1,564 @@
+/* =====================================================
+   style.css — ملف التنسيق المشترك لكل صفحات المتجر
+   (CSS3 فقط: محدّدات، نموذج الصندوق، Flexbox، Grid، media query)
+   ===================================================== */
+
+/* ---------- 1) إعدادات عامة ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #222222;
+  background-color: #f5f7fb;
+}
+
+a {
+  color: #24466d;
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  color: #24466d;
+  line-height: 1.4;
+}
+
+h1 { font-size: 32px; }
+h2 { font-size: 24px; }
+h3 { font-size: 18px; }
+
+ul {
+  padding-right: 20px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #d9e1ee;
+  margin: 15px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 0;
+}
+
+main section {
+  margin-bottom: 40px;
+}
+
+/* ---------- 2) الترويسة والتنقل (Flexbox) ---------- */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 12px 5%;
+  background-color: #24466d;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.site-header nav a {
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: #dbe6f5;
+}
+
+.site-header nav a:hover,
+.site-header nav a.active {
+  background-color: #ffffff;
+  color: #24466d;
+}
+
+.search {
+  display: flex;
+  gap: 5px;
+}
+
+.search input {
+  width: 200px;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+.search button {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #e8eef7;
+  color: #24466d;
+  cursor: pointer;
+}
+
+.header-icons {
+  font-size: 20px;
+  color: #ffffff;
+  letter-spacing: 8px;
+}
+
+/* ---------- 3) الأزرار ---------- */
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 6px;
+  background-color: #24466d;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #1a3350;
+}
+
+.btn.light {
+  background-color: #ffffff;
+  color: #24466d;
+}
+
+.btn.light:hover {
+  background-color: #dbe6f5;
+}
+
+/* ---------- 4) مكان الصور (تضع صورك داخل figure) ---------- */
+figure {
+  background-color: #e3eaf5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+}
+
+.thumb {
+  min-height: 170px;
+}
+
+.hero-media {
+  flex: 1 1 300px;
+  min-height: 260px;
+}
+
+/* ---------- 5) الصفحة الرئيسية ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 40px;
+  min-height:550px ;
+  border-radius: 12px;
+  background-image: url( photo_2026-11-27_07-18-54.jpg);
+  background-size: cover;
+  background-position: center 75%;
+  background-repeat: no-repeat;
+}
+
+.hero > div {
+  flex:0 1 auto;
+  background-color: rgba(18,78,120,0.72);
+  padding: 16px 20px;
+  border-radius: 12px;
+  max-width: 340px;
+  width:fit-content;
+}
+
+.hero h1 {
+  font-size: 30px;
+  margin: 10px 0;
+  color: #ffffff;
+  text-shadow: 0 2px 6px  rgba(0, 0,0, 0.35);
+}
+
+.hero p {
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-shadow: 0 2px 6px  rgba(0,0,0, 0.35);
+}
+
+.eyebrow {
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.category {
+  display: block;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.category figure {
+  min-height: 130px;
+  margin-bottom: 10px;
+}
+
+.category:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.tip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 25px 30px;
+  border-right: 6px solid #24466d;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+
+/* ---------- 6) بطاقات المنتجات (Grid) ---------- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.product-card .btn {
+  margin-top: auto;
+}
+
+.price {
+  min-height: 1.7em;
+  font-size: 18px;
+  font-weight: bold;
+  color: #c0392b;
+}
+
+.stars {
+  color: #f0a500;
+  letter-spacing: 2px;
+}
+
+/* ---------- 7) صفحة المنتجات ---------- */
+.page-title {
+  margin-bottom: 25px;
+}
+
+.page-title p:first-child {
+  font-size: 14px;
+  color: #5b7391;
+}
+
+.catalog-layout {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.filters,
+.form-card,
+.summary {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.filters h2 {
+  margin-bottom: 10px;
+}
+
+.filters h3 {
+  margin: 10px 0 5px;
+}
+
+.filters label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.filters .btn {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.price-range {
+  display: flex;
+  gap: 8px;
+}
+
+.price-range input {
+  width: 100%;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid #b8c4d8;
+  border-radius: 6px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+select {
+  padding: 6px 10px;
+  border: 1px solid #b8c4d8;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+  background-color: #ffffff;
+}
+
+/* ---------- 8) صفحة تفاصيل المنتج ---------- */
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.gallery .main-photo {
+  min-height: 320px;
+  margin-bottom: 12px;
+}
+
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.thumbs figure {
+  min-height: 80px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.specs li {
+  margin-bottom: 4px;
+}
+
+.buy-form {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.buy-form label {
+  display: block;
+}
+
+.buy-form input {
+  width: 90px;
+}
+
+/* ---------- 9) النماذج (التسجيل والطلب) ---------- */
+.checkout-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  align-items: start;
+  margin-top: 20px;
+}
+
+fieldset {
+  margin-bottom: 20px;
+  padding: 15px 20px;
+  border: 1px solid #d9e1ee;
+  border-radius: 8px;
+}
+
+legend {
+  padding: 0 8px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #24466d;
+}
+
+.form-card label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.form-card input[type="text"],
+.form-card input[type="email"],
+.form-card input[type="password"],
+.form-card input[type="tel"],
+.form-card select,
+.form-card textarea {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  padding: 9px 12px;
+  border: 1px solid #b8c4d8;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+  border-color: #24466d;
+  outline: 2px solid #b8cbe6;
+}
+
+.form-card label.radio,
+.form-card label.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+}
+
+.form-card .btn {
+  width: 100%;
+}
+
+.hint {
+  font-size: 13px;
+  font-weight: normal;
+  color: #5b7391;
+}
+
+.summary h2 {
+  margin-bottom: 10px;
+}
+
+.summary p {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.summary h3 {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.summary .btn {
+  display: block;
+}
+
+.note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #5b7391;
+}
+
+/* ---------- 10) التذييل ---------- */
+footer {
+  padding: 20px;
+  background-color: #24466d;
+  color: #dbe6f5;
+  text-align: center;
+}
+
+/* ---------- 11) التجاوب مع الشاشات الأصغر (media query) ---------- */
+@media (max-width: 800px) {
+  .site-header {
+    justify-content: center;
+  }
+
+  .catalog-layout,
+  .checkout-layout,
+  .product-detail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero {
+    padding: 25px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 520px) {
+  h1 { font-size: 26px; }
+  h2 { font-size: 21px; }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .search input {
+    flex: 1;
+    width: auto;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+}
